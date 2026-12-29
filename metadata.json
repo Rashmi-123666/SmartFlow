@@ -1,0 +1,6 @@
+{
+  "name": "SmartFlow CRM",
+  "description": "Full-stack CRM and business automation platform with React, Express, MySQL/TiDB relational schema, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
