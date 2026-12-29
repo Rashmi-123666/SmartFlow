@@ -12,6 +12,17 @@ SmartFlow CRM is a multi-tenant, workspace-isolated Customer Relationship Manage
 
 Screenshots are not currently committed in this repository. To add them, place captured PNG files in a `docs/screenshots/` folder (for example: `dashboard.png`, `pipeline.png`, `customers.png`, `reports.png`) and link them here with standard Markdown image syntax.
 
+## Application Screenshots
+
+### Dashboard
+![SmartFlow Dashboard](screenshots/dashboard_.png)
+
+### Sales Pipeline
+![SmartFlow Sales Pipeline](screenshots/pipeline.png)
+
+### Lead Management
+![SmartFlow Lead Management](screenshots/leads.png)
+
 ---
 
 ## Key Features
